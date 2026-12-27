@@ -1,16 +1,54 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**shiguangzhe-1981/shiguangzhe-1981** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 拾光者
 
-Here are some ideas to get you started:
+**把技术讲成人话，把材料写清楚，把做过的事留下来。**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+信息化建设与管理 · 公文写作 · AI 协作
+
+</div>
+
+---
+
+## 我在做什么
+
+| | |
+|---|---|
+| **信息化建设** | 在体制内单位做网信建设的规划与落地。关心一件事：算力和工具怎么真正变成生产力，而不是变成新的负担。 |
+| **文字工作** | 公文、研究报告、专题分析。相信格式不是束缚，格式是让内容不被误读的护栏。 |
+| **AI 的实际使用** | 不用它写"看起来像那么回事"的话，用它省掉重复劳动，把时间留给自己判断。 |
+
+---
+
+## 我的知识库
+
+日常在用的方法、模板、速查卡，都放在这里：
+
+**→ [shiguangzhe](https://github.com/shiguangzhe-1981/shiguangzhe)**
+
+| 内容 | 是什么 |
+|---|---|
+| 公文格式速查 | GB/T 9704 的排版参数，写材料时随手核对 |
+| AI 协作的七个动作 | 怎么问才不空、怎么验才不假 |
+| Markdown 十五分钟 | 不会排版也能写出结构清楚的稿子 |
+| 模板三份 | 通知 / 研究报告 / 周台账，复制即用 |
+
+网站版：[shiguangzhe-1981.github.io/shiguangzhe](https://shiguangzhe-1981.github.io/shiguangzhe/)
+
+---
+
+## 三句常说的话
+
+> 工具的意义不在于先进，在于你真的会用它第二次。
+
+> 写作是把想清楚的东西放下来。归档是让放下来的东西不再丢。
+
+> 判断不能外包，签字更不能。
+
+---
+
+<div align="center">
+
+*—— 慢一点，但留下痕迹。*
+
+</div>
